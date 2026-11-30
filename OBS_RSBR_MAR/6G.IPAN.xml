@@ -3,21 +3,21 @@
   <Source>ON</Source>
   <Module>ObsPy 1.4.2</Module>
   <ModuleURI>https://www.obspy.org</ModuleURI>
-  <Created>2026-11-30T19:54:14.553290Z</Created>
-  <Network code="6G" startDate="2025-09-25T00:00:00.000000Z">
+  <Created>2026-11-30T20:36:33.888234Z</Created>
+  <Network code="6G" startDate="2025-09-25T00:00:00.000000Z" endDate="2050-09-25T00:00:00.000000Z">
     <Description>OBS from RSBR-Mar project</Description>
-    <Station code="IPAN">
+    <Station code="IPAN" startDate="2025-09-25T00:00:00.000000Z" endDate="2050-09-25T00:00:00.000000Z">
       <Latitude unit="DEGREES">-23.9850006</Latitude>
       <Longitude unit="DEGREES">-40.6817316</Longitude>
-      <Elevation unit="METERS">-2763.0</Elevation>
+      <Elevation unit="METERS">2763.0</Elevation>
       <Site>
         <Name></Name>
       </Site>
-      <CreationDate>2026-11-30T19:54:14.553407Z</CreationDate>
+      <CreationDate>2026-11-30T20:36:33.888414Z</CreationDate>
       <Channel code="HHZ" locationCode="">
         <Latitude unit="DEGREES">-23.9850006</Latitude>
         <Longitude unit="DEGREES">-40.6817316</Longitude>
-        <Elevation unit="METERS">-2763.0</Elevation>
+        <Elevation unit="METERS">2763.0</Elevation>
         <Depth unit="METERS">0.0</Depth>
         <Azimuth unit="DEGREES">0.0</Azimuth>
         <Dip unit="DEGREES">-90.0</Dip>
@@ -579,7 +579,7 @@
         </Comment>
         <Latitude unit="DEGREES">-23.9850006</Latitude>
         <Longitude unit="DEGREES">-40.6817316</Longitude>
-        <Elevation unit="METERS">-2763.0</Elevation>
+        <Elevation unit="METERS">2763.0</Elevation>
         <Depth unit="METERS">0.0</Depth>
         <Azimuth unit="DEGREES" minusError="4.0" plusError="4.0">197.8</Azimuth>
         <Dip unit="DEGREES">0.0</Dip>
@@ -1141,7 +1141,7 @@
         </Comment>
         <Latitude unit="DEGREES">-23.9850006</Latitude>
         <Longitude unit="DEGREES">-40.6817316</Longitude>
-        <Elevation unit="METERS">-2763.0</Elevation>
+        <Elevation unit="METERS">2763.0</Elevation>
         <Depth unit="METERS">0.0</Depth>
         <Azimuth unit="DEGREES" minusError="4.0" plusError="4.0">107.8</Azimuth>
         <Dip unit="DEGREES">0.0</Dip>
@@ -1700,7 +1700,7 @@
       <Channel code="HDH" locationCode="">
         <Latitude unit="DEGREES">-23.9850006</Latitude>
         <Longitude unit="DEGREES">-40.6817316</Longitude>
-        <Elevation unit="METERS">-2763.0</Elevation>
+        <Elevation unit="METERS">2763.0</Elevation>
         <Depth unit="METERS">0.0</Depth>
         <SampleRate unit="SAMPLES/S">100.0</SampleRate>
         <Response>
